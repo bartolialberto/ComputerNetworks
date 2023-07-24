@@ -1,0 +1,7 @@
+site_url: https://bartolialberto.github.io/ComputerNetworks/
+site_name: Reti di Calcolatori e Principi di Cybersecurity - University of Trieste
+plugins:
+  - search
+  - awesome-pages
+theme:
+  name: material
