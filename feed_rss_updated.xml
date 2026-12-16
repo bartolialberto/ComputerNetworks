@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet type="text/xsl" href="rss.xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    
+    <title>Reti di Calcolatori e Principi di Cybersecurity</title>
+    <description>Aggiornamenti al materiale del corso</description>
+    <link>https://bartolialberto.github.io/ComputerNetworks/</link>
+    <atom:link href="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
+
+    
+    
+    
+    <language>it</language>
+
+    
+    <pubDate>Wed, 16 Dec 2026 13:47:11 -0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:47:11 -0000</lastBuildDate>
+    <ttl>1440</ttl>
+
+    
+    <generator>MkDocs RSS plugin - v1.20.0</generator>
+
+    
+    
+    <image>
+      <url>None</url>
+      <title>Reti di Calcolatori e Principi di Cybersecurity</title>
+      <link>https://bartolialberto.github.io/ComputerNetworks/</link>
+    </image>
+    
+
+    
+    
+    <item>
+      <title>Il Corso</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Corso&lt;/h1&gt;
+&lt;p&gt;Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity. &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[Come organizzo lo studio di Internet](NotListed/C...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/</link>
+      <pubDate>Wed, 16 Dec 2026 12:55:37 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Aggiornamenti recenti</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Aggiornamenti recenti&lt;/h1&gt;
+&lt;p&gt;Le pagine del sito modificate più di recente. L&#39;elenco è generato
+automaticamente dalla cronologia delle revisioni.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;*&lt;em&gt;2026-12-16&lt;/em&gt;...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/Aggiornamenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:55:37 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/Aggiornamenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;WWW: Documenti e URL&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.ic3.gov/Media/Y2022/PSA220118&#34;&gt;Cybercriminals Tampering with QR Codes to Steal Victim Funds&lt;/a&gt; The FBI is is...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:55:37 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;Internetwork&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://blog.erratasec.com/2013/10/whats-max-speed-on-ethernet.html#.XFRQq6rYoaY&#34;&gt;What&#39;s the max speed on Ethernet?&lt;/a&gt; A 1-gbps ...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/5%20-%20IP/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:55:37 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/5%20-%20IP/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;Processi Comunicanti&lt;/h2&gt;
+&lt;h3&gt;RFC&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.rfc-editor.org/&#34;&gt;The RFC Series&lt;/a&gt; Sito ufficiale con tutti gli RFC&lt;/li&gt;
+&lt;li&gt;[RFC per Reti di Calcolatori]...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Il modello ISO-OSI</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Il modello ISO/OSI&lt;/h1&gt;
+&lt;p&gt;Questo è un mio blog post del 2013.&lt;/p&gt;
+&lt;p&gt;Ancora attuale al punto che in Ottobre 2023 uno dei più grandi esperti di networking e cybersecuri...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Il%20modello%20ISO-OSI/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Il%20modello%20ISO-OSI/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;DNS - Architettura&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://dnib.com/dashboards/&#34;&gt;Domain Name Industry Brief - Dashboards&lt;/a&gt; Dati statistici sulla dimensione del DNS.&lt;/li&gt;
+&lt;li&gt;[DNS ...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Come funziona</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Appunti (anni precedenti al 2024/2025)&lt;/h1&gt;
+&lt;p&gt;**Questi appunti sono relativi a come funziona internamente il DNS. Argomento che dal 2024/2025 non è più parte del...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Appunti%20DNS%20impl/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Appunti%20DNS%20impl/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Wireshark DNS</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Wireshark DNS&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;This activity is not essential for the exam.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;*You may want to play with Wireshark (a tool for capturing and analyzing network traffic)...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Wireshark%20DNS/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/2%20-%20DNS/Wireshark%20DNS/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Cyberchef Encoding</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Cyberchef&lt;/h1&gt;
+&lt;p&gt;*Cyberchef is a simple, intuitive &lt;a href=&#34;https://gchq.github.io/CyberChef/&#34;&gt;web app&lt;/a&gt; for carrying out all manner of &#34;cyber&#34; operations within a web br...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Cyberchef%20encoding/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Cyberchef%20encoding/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - The Big Brother II</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;The Big Brother II&lt;/h1&gt;
+&lt;p&gt;**Questa sezione è un mio blog post di qualche anno fa. Ha contenuti credo ancora interessanti da un punto di vista culturale in senso ...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/The%20Big%20Brother%20II/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/The%20Big%20Brother%20II/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - The Big Brother I</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;The Big Brother I&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Questo materiale non fa più parte del corso.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;**E&#39; molto importante per comprendere molti aspetti della nostra vita quotidiana, comu...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/The%20Big%20Brother/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/The%20Big%20Brother/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Lab - Web Server</title>
+      
+      
+      
+      
+      <description>&lt;p&gt;Gli esempi qui indicati fanno riferimento al contenuto del folder &lt;code&gt;Esempi Web&lt;/code&gt; disponibile nel folder delle slides. Scaricare l&#39;intero folder sul proprio PC....&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Web%20Server/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/3%20-%20Web/Web%20Server/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;E-mail: Architettura&lt;/h2&gt;
+&lt;p&gt;Molti siti web offrono un servizio di &#34;spiegazione&#34; del significato dei mail headers. Questi siti web sono molto ben fatt...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/4%20-%20Email/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/4%20-%20Email/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Email Studenti UniTS</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Email studenti (Ottobre 2023)&lt;/h1&gt;
+&lt;p&gt;**Prima di scrivere questo documento ho dato agli studenti informazioni diverse e non accurate, anche e soprattutto perché a...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/4%20-%20Email/Email%20Studenti%20Universit%C3%A0%20Trieste/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/4%20-%20Email/Email%20Studenti%20Universit%C3%A0%20Trieste/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - DHCP VPN IPv6</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Extra&lt;/h1&gt;
+&lt;h2&gt;DHCP&lt;/h2&gt;
+&lt;p&gt;Nel corso abbiamo presentato DHCP in maniera molto semplificata e molto diversa dalla realtà. Se qualcuno volesse avere un&#39;idea del &#34;DHCP ...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/5%20-%20IP/DHCP%20VPN%20IPv6/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/5%20-%20IP/DHCP%20VPN%20IPv6/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;Security: Introduzione&lt;/h2&gt;
+&lt;h3&gt;&#34;Software perfetto&#34;&lt;/h3&gt;
+&lt;p&gt;Ho detto che assumeremo software perfetto ma che gran parte dei &#34;problemi reali&#34; nascono dal f...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Approfondimenti/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Crittografia in pratica</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Crittografia in pratica - Qualche dettaglio&lt;/h1&gt;
+&lt;p&gt;L&#39;uso &#34;pratico&#34; della crittografia si basa su molti dettagli non presentati nel corso. In questa sezione sono ...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Crypto%20in%20pratica/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Crypto%20in%20pratica/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Lab - Cyberchef Crypto</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Cyberchef Crypto - OPTIONAL&lt;/h1&gt;
+&lt;p&gt;*Cyberchef is a simple, intuitive &lt;a href=&#34;https://gchq.github.io/CyberChef/&#34;&gt;web app&lt;/a&gt; for carrying out all manner of &#34;cyber&#34; operatio...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Extra - Protezione file con password</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Protezione del contenuto di un file basata su password&lt;/h1&gt;
+&lt;p&gt;**Questa pagina contiene approfondimenti credo &#34;molto interessanti&#34; ma che non sono parte del prog...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Protezione%20file%20con%20password/</link>
+      <pubDate>Wed, 16 Dec 2026 12:52:09 +0000</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Protezione%20file%20con%20password/</guid>
+      
+    </item>
+    
+  </channel>
+</rss>
