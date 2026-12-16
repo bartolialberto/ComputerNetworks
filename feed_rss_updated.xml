@@ -13,8 +13,8 @@
     <language>it</language>
 
     
-    <pubDate>Wed, 16 Dec 2026 14:34:40 -0000</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 14:34:40 -0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 15:49:32 -0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:49:32 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -37,13 +37,13 @@
       
       
       
-      <description>&lt;h1&gt;Corso&lt;/h1&gt;
-&lt;p&gt;Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity. &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;[Come organizzo lo studio di Internet](NotListed/C...&lt;/li&gt;
-&lt;/ul&gt;</description>
+      <description>&lt;div class=&#34;grid cards&#34; markdown&gt;
+
+- :material-book-open-page-variant: __Corso__
+
+    Obiettivi principali: capire come funziona Internet; capire i fondament...</description>
       <link>https://bartolialberto.github.io/ComputerNetworks/</link>
-      <pubDate>Wed, 16 Dec 2026 12:55:37 +0100</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:49:25 +0100</pubDate>
       <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/</guid>

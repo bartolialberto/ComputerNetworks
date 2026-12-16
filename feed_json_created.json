@@ -23,9 +23,9 @@
             "id": "https://bartolialberto.github.io/ComputerNetworks/",
             "url": "https://bartolialberto.github.io/ComputerNetworks/",
             "title": "Il Corso",
-            "content_html": "<h1>Corso</h1>\n<p>Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity. </p>\n<ul>\n<li>[Come organizzo lo studio di Internet](NotListed/C...</li>\n</ul>",
+            "content_html": "<div class=\"grid cards\" markdown>\n\n- :material-book-open-page-variant: __Corso__\n\n    Obiettivi principali: capire come funziona Internet; capire i fondament...",
             "image": null,
-            "date_modified": "2026-12-16T12:55:37+01:00",
+            "date_modified": "2026-12-16T16:49:25+01:00",
             "date_published": "2026-12-16T12:52:09+01:00",
             "authors": [],
             "tags": null
