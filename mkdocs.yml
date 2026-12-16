@@ -51,6 +51,9 @@ plugins:
 markdown_extensions:
   - attr_list
   - md_in_html
+  # Blocchi a comparsa (<details>): schede della home page chiuse per
+  # impostazione predefinita, si aprono con un clic.
+  - pymdownx.details
   # Abilita le icone in formato :material-nome-icona:, usate nella griglia
   # della home page. Senza questa estensione restano testo letterale.
   - pymdownx.emoji:

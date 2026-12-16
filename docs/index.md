@@ -1,7 +1,7 @@
 
-<div class="grid cards" markdown>
+<div class="grid" markdown>
 
-- :material-book-open-page-variant: __Corso__
+??? card ":material-book-open-page-variant: __Corso__"
 
     Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity.
 
@@ -9,7 +9,7 @@
     
     [Argomenti](slide-merged.md).
 
-- :material-book-open-page-variant: __Esame__
+??? card ":material-book-open-page-variant: __Esame__"
 
     _Leggere con attenzione_ le [slide di presentazione del corso](https://docs.google.com/presentation/d/18j-GE-EVEtODLe_UXR0H7NZvYNAvVbnN/edit?usp=drive_link&ouid=108514973197758311322&rtpof=true&sd=true) perché dicono quasi tutto: contenuti, modalità d'esame ed altro.
     
@@ -24,13 +24,13 @@
 
     Consiglio caldamente la lettura dei "Consigli per questo esame" nella navigation bar.
 
-- :material-book-open-page-variant: __Slide ed Esercizi__
+??? card ":material-book-open-page-variant: __Slide ed Esercizi__"
 
     Le slide saranno distribuite su Microsoft Teams. Coprono l'intero corso.
 
     [Esercizi](Esercizi.md)
 
-- :material-book-open-page-variant: __Materiale didattico aggiuntivo__
+??? card ":material-book-open-page-variant: __Materiale didattico aggiuntivo__"
 
     _Risorse_: Link a siti web per soddisfare curiosità o per approfondimento personale (*non* necessari per sostenere l'esame.
 
@@ -40,7 +40,7 @@
 
     Tutto linkato nell'[elenco di argomenti](slide-merged.md).
 
-- :material-book-open-page-variant: __Esercitazioni pratiche da svolgere in autonomia__
+??? card ":material-book-open-page-variant: __Esercitazioni pratiche da svolgere in autonomia__"
 
     _Lab_: Alcune consigliate per l'esame ed altre solo per chi è interessato a questi argomenti.
 
@@ -48,7 +48,7 @@
 
     Tutto linkato nell'[elenco di argomenti](slide-merged.md).
 
-- :material-book-open-page-variant: __NotebookLM__
+??? card ":material-book-open-page-variant: __NotebookLM__"
 
     E' uno strumento basato sulla cosiddetta intelligenza artificiale: una specie di ChatGPT che però risponde solo sulla base dei documenti che ci sono stati inseriti. La probabilità di avere risposte errate alle proprie domande è quindi, in linea di principio, molto più bassa (anche se non ci sono garanzie).
 
@@ -57,7 +57,7 @@
 
     [NotebookLM contenente gli RFC](https://notebooklm.google.com/notebook/cd2d864a-47cd-4479-a3f2-1a33c004dc0c) Un NotebookLM in cui ho inserito tutti gli RFC usati in questo corso. Utile per soddisfare curiosità o rispondere a dubbi molto specifici (esempio: _"come si può trasferire un file in streaming su HTTP?"_ o _"cosa significa la stringa che segue HELO in SMTP?"_). Inutile ai fini dell'esame.
 
-- :material-book-open-page-variant: __RSS Feed__
+??? card ":material-book-open-page-variant: __RSS Feed__"
 	È possibile seguire gli aggiornamenti anche via RSS:
     [feed_rss_updated.xml](https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml).
 
