@@ -1,7 +1,77 @@
 site_url: https://bartolialberto.github.io/ComputerNetworks/
-site_name: Reti di Calcolatori e Principi di Cybersecurity - University of Trieste
+site_name: "Reti di Calcolatori e Principi di Cybersecurity"
+
+extra:
+  analytics:
+    provider: google
+    property: G-DPWZ1PTD0F
+  homepage: https://bartoli.inginf.units.it
+  consent:
+    title: Cookie consent
+    description: >-
+      Utilizziamo i cookie per misurare l'efficacia della documentazione.
+    cookies:
+      analytics:
+        name: Google Analytics
+        checked: false  # Di default disattivato finché l'utente non accetta
+
 plugins:
   - search
+  - autolinks
   - awesome-pages
+  - exclude:
+      glob:
+        - "*.gform"
+        - "*.gsheet"
+        - "*.pdf"
+        - "*.ipynb"
+
 theme:
   name: material
+  language: it
+  logo:
+    bernabeusmall.png
+  favicon: bernabeusmall.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  # Colors are defined in docs/css/custom.css (primary/accent: custom)
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Tema chiaro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Tema automatico
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - css/custom.css
+
+extra_javascript:
+  - js/reset-nav.js
+  - js/link-cards.js
+
+

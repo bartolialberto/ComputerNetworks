@@ -1,0 +1,14 @@
+# MkDocs build output
+site/
+
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Editor / OS
+.idea/
+.DS_Store
+
+# Claude Code local tooling
+.claude/

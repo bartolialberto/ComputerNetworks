@@ -1,1 +1,2 @@
-# Cybersecurity Course - University of Trieste
+# Computer Networks Course - University of Trieste
+
