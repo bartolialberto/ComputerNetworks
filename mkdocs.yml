@@ -33,6 +33,11 @@ plugins:
   # menu di navigazione e non deve comparire nel feed.
   - rss:
       match_path: "(?!NotListed/).*"
+      # Il plugin converte i timestamp git con datetime.fromtimestamp(),
+      # che produce l'ora locale: va quindi etichettata con il fuso locale,
+      # altrimenti le date del feed risultano sfasate di un'ora.
+      date_from_meta:
+        default_timezone: Europe/Rome
       feed_title: "Reti di Calcolatori e Principi di Cybersecurity"
       feed_description: "Aggiornamenti al materiale del corso"
       length: 20
