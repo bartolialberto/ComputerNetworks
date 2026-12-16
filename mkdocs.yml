@@ -2,10 +2,6 @@ site_url: https://bartolialberto.github.io/ComputerNetworks/
 site_name: "Reti di Calcolatori e Principi di Cybersecurity"
 
 extra:
-  social:
-    - icon: material/rss
-      link: feed_rss_updated.xml
-      name: Feed RSS degli aggiornamenti
   analytics:
     provider: google
     property: G-DPWZ1PTD0F
@@ -49,6 +45,7 @@ plugins:
 
 theme:
   name: material
+  custom_dir: overrides
   language: it
   logo:
     bernabeusmall.png
