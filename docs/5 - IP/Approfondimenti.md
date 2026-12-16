@@ -3,8 +3,9 @@
 ## Internetwork
 
 - [What's the max speed on Ethernet?](https://blog.erratasec.com/2013/10/whats-max-speed-on-ethernet.html#.XFRQq6rYoaY) A 1-gbps Ethernet link has the precise bit-rate of 1000000000.0 bits-per-second (bps). But for port scanning, the more important metric is "packets-per-second" (pps). We have to divided the bit rate by packet size in order to get the packet rate. In this post, I "show my work" showing the math to derive this.
-- [Cloudflare Radar - Traffic (Italy)](https://radar.cloudflare.com/traffic/it#mobile-vs-desktop) Interesting statistics on the type of traffic observed by Cloudflare in Italy (as well as in every other country...)
-- [Cloudflare Radar - Performance (Italy)](https://radar.cloudflare.com/quality/it) this is about Internet performance (bandwidth, latency, DNS response time)
+- [Cloudflare Radar - Traffic (Italy)](https://radar.cloudflare.com/traffic/it#mobile-vs-desktop) Interesting statistics on the type of traffic observed by Cloudflare in Italy (as well as in every other country).
+- [Cloudflare Radar - Performance (Italy)](https://radar.cloudflare.com/quality/it) this is about Internet performance (bandwidth, latency, DNS response time).
+- [PROTOCOL EXPLORER - LEARN HOW THE INTERNET WORKS](https://protocol-explorer-alpha.vercel.app) Bellissimo sito con animazioni interattive e spiegazioni di traffico reale per molti protocolli. **Attenzione**. Può essere rischioso come strumento di studio e preparazione per due motivi: mostra il traffico reale, non quello semplificato perché diverso (DHCP, TLS) o semplificato perché omesso (apertura connessioni TCP) che facciamo nel corso; non fa riflettere su come si ottengono le informazioni per costruire frame/pacchetti, il che è fondamentale nel corso (esempio: nei frame indirizzati al router, come è ottenuto l'indirizzo Ethernet di destinazione). Fatte queste premesse, è bellissimo. 
 
 ## Network Number: Definizione ed Allocazione
 
@@ -48,4 +49,3 @@ Un Racconto Personale del Primo Collegamento a Internet](https://www.cs.unibo.it
 
 - [Internet Exposure Dashboard, Italy (Shodan)](https://exposure.shodan.io/#/IT) Quantità e tipologia di dispositivi "vulnerabili" esposti su Internet in Italia. Per approfondire è necessario fare login e conoscere la sintassi per fare query specifiche per protocollo, locazione, etc.
 - [Honeypot dashboard (Shadowserver)](https://dashboard.shadowserver.org/#honeypot) Statistiche aggiornate quotidianamente sui tentativi di attacco ricevuti da dispositivi intenzionalmente esposti su Internet ("honeypot"). Questo sito mantiene anche statistiche sui dispositivi vulnerabili esposti du Internet.
-

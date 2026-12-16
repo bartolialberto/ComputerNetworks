@@ -148,9 +148,14 @@ Quanto segue è per i browser Chromium-based (Chrome, Edge, Vivaldi).
 
 ## Analytics e Tracking
 
-- [Browser fingerprinting](https://kuber.studio/cookie/) Scoprite quante cose scopre del vostro browser questo sito web.
+- [WEB TRACKING: PERCHE' SMARTPHONE E PC CI SORVEGLIANO](https://bartoli.inginf.units.it/talks) Mio seminario di un paio d'anni fa per una associazione studentesca. Credo sia molto utile ed interessante.
 
-### Tracking senza third-party cookies
+### Tracking senza third-party cookies 1
+
+- [Browser fingerprinting](https://kuber.studio/cookie/) Scoprite quante cose scopre del vostro browser questo sito web. Cose che scopre _senza usare cookie_ (verificate l'elenco dei cookie del vostro browser: non ci troverete nessun cookie per quel sito --- forse ce lo troverete dopo, non so; ma non prima). Spesso ciò che scopre il sito web (_"fingerprint del browser"_) è sufficiente per riconoscere un particolare browser in una grande insieme di browser. Ciò significa che un sito web che applica quelle tecniche è in grado di riconoscere lo stesso browser tra tutti quelli che lo contattano, anche senza usare cookie.
+- [The Big Brother](The Big Brother.md) Materiale che non fa più parte del corso. Descrive in dettaglio tecniche per fare tracking e per utilizzare le informazioni corrispondenti. Un pò vecchio, ma utile per farsi un'idea.
+
+### Tracking senza third-party cookies 2
 
 Most browsers today block third party cookies. Google Analytics bypasses third-party cookie restrictions primarily because it does not rely on third-party cookies for standard traffic measurement. Instead, it uses first-party cookies.
 
@@ -179,3 +184,11 @@ _Browser with "strict" blocking: network traffic._
 
 ![img_1.png](img_1.png)
 _Browser without any blocking: network traffic._
+
+# Advertising
+
+Le pubblicità su web sono anche un metodo di attacco. Molti esperti di cybersecurity raccomandano l'uso di "ad blockers" come strumento difensivo nei confronti dei _malicious advertising_ ("malvertising").
+
+
+- [TamperedChef serves bad ads, with infostealers as the main course](https://www.sophos.com/en-us/blog/tamperedchef-serves-bad-ads-with-infostealers-as-the-main-course) Esempio di advertising che presenta all'utente un programma apparentemente utile. Se l'utente clicca sull'advertising ed installa quel programma, allora installa anche un malware (contenuto dentro a quel programma).
+- [Exposing AdFection: How Discover-Tech Turned Targeted Ads Into a Pipeline for Zero-Click Mercenary Spyware](https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware/) Esempio di advertising che installa direttamente un malware, senza nessun click sulla pubblicità o altre azioni da parte dell'utente. Questo esempio ha due differenze fondamentali rispetto al precedente: il malware viene installato automaticamente per il solo fatto di visualizzare la pubblicità (la risposta HTTP sfrutta una vulnerabilità del browser di tipo remote code execution); il malware viene inviato solo a determinati browser (_targeted_), non a tutti indiscriminatamente.

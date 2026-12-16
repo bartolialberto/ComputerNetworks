@@ -32,12 +32,13 @@ Il sito deve essere disponibile su un servizio di hosting a piacere. Il consigli
 
 E' necessario utilizzare un servizio di hosting a *file* come `github.io`. Esistono altri servizi per la creazione di siti detti “Content management system” come ad esempio Google Sites o Wordpress. Essi offrono un editor grafico per la creazione delle pagine e non permettono di scrivere direttamente il codice HTML. Questi servizi *NON* possono essere usati per l’esame. In caso di dubbi sulla ammissibilità del servizio ai fini dell’esame, chiedere direttamente al docente.
 
-
 ## Quando
 
 Il sito deve essere completato e pubblicato *almeno 7 giorni* prima dell’esame o della provetta.
 
-Il corrispondente URL dovrà essere reso disponibile al docente nel form di iscrizione alla provetta (che sarà reso pubblico in mailing list) oppure nelle note aggiuntive del form di iscrizione all'esame su esse3.
+## Dove inserire l'URL
+
+L' URL del sito dovrà essere reso disponibile al docente in [questo form](https://docs.google.com/forms/d/e/1FAIpQLSdvnmRHWtxR_DyCtRAfd1a8upSVkpREu_N5EdIIkcxgyailhQ/viewform?usp=sharing&ouid=108514973197758311322).
 
 ## Script di esempio
 

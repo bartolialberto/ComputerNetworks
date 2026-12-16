@@ -9,6 +9,7 @@ Obiettivi principali: capire come funziona Internet; capire i fondamenti della C
 
 - *Leggere con attenzione* le [slide di presentazione del corso](https://docs.google.com/presentation/d/18j-GE-EVEtODLe_UXR0H7NZvYNAvVbnN/edit?usp=drive_link&ouid=108514973197758311322&rtpof=true&sd=true) perché dicono quasi tutto: contenuti, modalità d'esame ed altro.
 - Necessario presentare *in anticipo* un semplice sito web con [questi requisiti](Sito web per esame.md) (*"posso farmi aiutare da [ChatGPT](ChatGPT.md)?"*)
+- L'URL del sito deve essere inserito in un form
 - Appelli straordinari, ricevimento, orario delle lezioni etc: ["Teaching"](https://bartoli.inginf.units.it/didattica).
 - Consiglio caldamente la lettura dei "Consigli per questo esame" nel menu a fianco.
 
