@@ -12,9 +12,9 @@
             "id": "https://bartolialberto.github.io/ComputerNetworks/",
             "url": "https://bartolialberto.github.io/ComputerNetworks/",
             "title": "Il Corso",
-            "content_html": "<div class=\"grid cards\" markdown>\n\n- :material-book-open-page-variant: __Corso__\n\n    Obiettivi principali: capire come funziona Internet; capire i fondament...",
+            "content_html": "<div class=\"grid\" markdown>\n\n??? card \":material-book-open-page-variant: __Corso__\"\n\n    Obiettivi principali: capire come funziona Internet; capire i fondam...",
             "image": null,
-            "date_modified": "2026-12-16T16:49:25+01:00",
+            "date_modified": "2026-12-16T17:04:38+01:00",
             "date_published": "2026-12-16T12:52:09+01:00",
             "authors": [],
             "tags": null
