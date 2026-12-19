@@ -1,7 +1,7 @@
 
 <div class="grid" markdown>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Corso</b></summary>
 
 Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity.
@@ -12,7 +12,7 @@ Obiettivi principali: capire come funziona Internet; capire i fondamenti della C
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Esame</b></summary>
 
 _Leggere con attenzione_ le [slide di presentazione del corso](https://docs.google.com/presentation/d/18j-GE-EVEtODLe_UXR0H7NZvYNAvVbnN/edit?usp=drive_link&ouid=108514973197758311322&rtpof=true&sd=true) perché dicono quasi tutto: contenuti, modalità d'esame ed altro.
@@ -27,7 +27,7 @@ Consiglio caldamente la lettura dei "Consigli per questo esame" nella navigation
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Slide ed Esercizi</b></summary>
 
 Le slide saranno distribuite su Microsoft Teams. Coprono l'intero corso.
@@ -36,7 +36,7 @@ Le slide saranno distribuite su Microsoft Teams. Coprono l'intero corso.
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Materiale didattico aggiuntivo</b></summary>
 
 _Risorse_: Link a siti web per soddisfare curiosità o per approfondimento personale (*non* necessari per sostenere l'esame.
@@ -49,7 +49,7 @@ Tutto linkato nell'[elenco di argomenti](NotListed/slide-merged.md).
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Esercitazioni pratiche da svolgere in autonomia</b></summary>
 
 _Lab_: Alcune consigliate per l'esame ed altre solo per chi è interessato a questi argomenti.
@@ -60,7 +60,7 @@ Tutto linkato nell'[elenco di argomenti](NotListed/slide-merged.md).
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>NotebookLM</b></summary>
 
 E' uno strumento basato sulla cosiddetta intelligenza artificiale: una specie di ChatGPT che però risponde solo sulla base dei documenti che ci sono stati inseriti. La probabilità di avere risposte errate alle proprie domande è quindi, in linea di principio, molto più bassa (anche se non ci sono garanzie).
@@ -71,7 +71,7 @@ E' uno strumento basato sulla cosiddetta intelligenza artificiale: una specie di
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Esame: Consigli</b></summary>
 
 [Come si deve svolgere un esame scritto](Consigli%20per%20questo%20esame/Come%20si%20deve%20svolgere%20un%20esame%20scritto.md)
@@ -87,7 +87,7 @@ E' uno strumento basato sulla cosiddetta intelligenza artificiale: una specie di
 E ricordate: [Un email non è un whatsapp!](Consigli%20per%20questo%20esame/Email%20vs%20whatsapp.md)
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Aggiornamenti Recenti</b></summary>
 
 [Aggiornamenti](NotListed/Aggiornamenti.md)

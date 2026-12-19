@@ -4,7 +4,7 @@
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Processi e TCP</b> <span class="badge">2 sezioni</span> <span class="badge">1 quiz/form</span></summary>
 
 - Modello client/server; "server" come processo vs calcolatore; importanza del tipo delle entità.
@@ -28,7 +28,7 @@ Tutti gli approfondimenti del capitolo: [Introduzione](../1%20-%20Introduction/A
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Protocolli e Proprieta</b> <span class="badge">3 sezioni</span> <span class="badge badge-colab">1 Colab</span> <span class="badge">9 quiz/form</span></summary>
 
 - Scale temporali: parallelismo indispensabile lato server e lato client.
@@ -65,7 +65,7 @@ Tutti gli approfondimenti del capitolo: [Introduzione](../1%20-%20Introduction/A
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>DNS Uso e Architettura</b> <span class="badge">5 sezioni</span> <span class="badge badge-colab">2 Colab</span> <span class="badge">6 quiz/form</span></summary>
 
 - Nomi al posto degli indirizzi IP; default name server e local resolver con cache.
@@ -100,7 +100,7 @@ Tutti gli approfondimenti del capitolo: [DNS](../2%20-%20DNS/Approfondimenti.md)
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>DNS Gestione Domini</b> <span class="badge">2 sezioni</span> <span class="badge">3 quiz/form</span></summary>
 
 - Proprietario di un dominio: controllo completo sui RR e sui sottodomini; delega → zone.
@@ -126,7 +126,7 @@ Tutti gli approfondimenti del capitolo: [DNS](../2%20-%20DNS/Approfondimenti.md)
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Web - Contenuti 1</b> <span class="badge">3 sezioni</span></summary>
 
 - WWW e URL (protocollo, server, risorsa); URL è localizzatore, non identificatore.
@@ -147,7 +147,7 @@ Tutti gli approfondimenti del capitolo: [Web](../3%20-%20Web/Approfondimenti.md)
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Web - Contenuti 2</b> <span class="badge">2 sezioni</span> <span class="badge">5 quiz/form</span></summary>
 
 - Come pubblicare un sito: PC proprio, calcolatore affittato, web hosting, website builder.
@@ -169,7 +169,7 @@ Tutti gli approfondimenti del capitolo: [Web](../3%20-%20Web/Approfondimenti.md)
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Web - HTTP</b> <span class="badge">3 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Formato di Request e Response; header principali; la Response non contiene nomi di file.
@@ -190,7 +190,7 @@ Tutti gli approfondimenti del capitolo: [Web](../3%20-%20Web/Approfondimenti.md)
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Web - Sessioni Auth</b> <span class="badge">4 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - HTTP è stateless: né connessione TCP né indirizzo IP identificano il Browser@Device.
@@ -212,7 +212,7 @@ Tutti gli approfondimenti del capitolo: [Web](../3%20-%20Web/Approfondimenti.md)
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Web - Tracking</b> <span class="badge">2 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Incognito = cookie table separata e non persistente: cancella solo la history locale.
@@ -238,7 +238,7 @@ Tutti gli approfondimenti del capitolo: [Web](../3%20-%20Web/Approfondimenti.md)
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Email - Arch Proto</b> <span class="badge">2 sezioni</span></summary>
 
 - Mailbox, indirizzo email, dominio email; RR MX: dominio email → host mail server (entità di tipo diverso).
@@ -258,7 +258,7 @@ Tutti gli approfondimenti del capitolo: [Email](../4%20-%20Email/Approfondimenti
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Email - Practical issues</b> <span class="badge">2 sezioni</span> <span class="badge badge-colab">1 Colab</span> <span class="badge">2 quiz/form</span></summary>
 
 - Sender Address Spoofing banale (`swaks`); spam su scala enorme.
@@ -288,7 +288,7 @@ Tutti gli approfondimenti del capitolo: [Email](../4%20-%20Email/Approfondimenti
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Network</b> <span class="badge">3 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Network vs internetwork.
@@ -313,7 +313,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - Internetwork</b> <span class="badge">2 sezioni</span> <span class="badge badge-colab">1 Colab</span></summary>
 
 - Internetwork come network virtuale; funzionalità di Internet (connectionless, unreliable, 4 byte, MTU 64 KB).
@@ -333,7 +333,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - Netnum</b> <span class="badge">5 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Network number: intervallo di lunghezza potenza di 2, con i K bit meno significativi a zero.
@@ -356,7 +356,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - How it works</b> <span class="badge">3 sezioni</span></summary>
 
 - Configurazione statica vs dinamica; DHCP semplificato (DISCOVER broadcast, OFFER) sulla stessa network.
@@ -373,7 +373,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - Subnetting</b> <span class="badge">2 sezioni</span></summary>
 
 - L'organizzazione acquista dall'ISP un range interno al blocco dell'ISP.
@@ -389,7 +389,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - Privati Residenziali</b> <span class="badge">4 sezioni</span> <span class="badge">3 quiz/form</span></summary>
 
 - Range privati riservati; il router di frontiera scarta i pacchetti con IP privato → connettività solo interna.
@@ -411,7 +411,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>IP - Firewall</b> <span class="badge">3 sezioni</span> <span class="badge">3 quiz/form</span></summary>
 
 - Vulnerabilità RCE e worm (SQL Slammer, WannaCry) → non si può più permettere ogni tipologia di traffico.
@@ -438,7 +438,7 @@ Tutti gli approfondimenti del capitolo: [Network e IP](../5%20-%20IP/Approfondim
 
 <div class="topics" markdown>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Security - Defs Crypto</b> <span class="badge">5 sezioni</span> <span class="badge badge-colab">1 Colab</span> <span class="badge">2 quiz/form</span></summary>
 
 - Scenario: sequenza di byte associata a un Subject, su canale nello spazio e nel tempo; Network Attacker che osserva, modifica, fabbrica.
@@ -469,7 +469,7 @@ Tutti gli approfondimenti del capitolo: [Network Security](../6%20-%20Network%20
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Certificati Uso</b> <span class="badge">2 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Certificato: associazione `<Subject, KPUB>` garantita da una Certification Authority.
@@ -489,7 +489,7 @@ Tutti gli approfondimenti del capitolo: [Network Security](../6%20-%20Network%20
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>HTTPS</b> <span class="badge">3 sezioni</span> <span class="badge">3 quiz/form</span></summary>
 
 - TLS su TCP: Secrecy, Integrity, Authentication del DNS name del server.
@@ -510,7 +510,7 @@ Tutti gli approfondimenti del capitolo: [Network Security](../6%20-%20Network%20
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Firma Digitale</b> <span class="badge">2 sezioni</span> <span class="badge">2 quiz/form</span></summary>
 
 - Limite di TLS: I+A valgono solo sulla connessione e solo mentre esiste.
@@ -530,7 +530,7 @@ Tutti gli approfondimenti del capitolo: [Network Security](../6%20-%20Network%20
 
 </details>
 
-<details class="topic" markdown>
+<details class="topic" name="topics" markdown>
 <summary><b>Certificati Impl</b> <span class="badge">4 sezioni</span> <span class="badge">3 quiz/form</span></summary>
 
 - Fidarsi di una CA le dà un potere enorme (casi Kazakhstan, Russia, regole europee).
