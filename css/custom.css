@@ -537,13 +537,10 @@ body,
 
 /* ---------- Griglia di schede ------------------------------------------ */
 /*
-   1. Larghezza minima delle colonne ridotta da 16rem (predefinito di
-      Material) a 14rem. Con il font di base al 125% 16rem valgono 320px,
-      quindi due colonne richiedono 648px: il padding laterale di 1.8rem di
-      .md-content__inner ne lasciava 615 e la griglia restava a una colonna.
+   Una sola colonna: ogni scheda occupa l'intera larghezza del contenuto.
 */
 .md-typeset .grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  grid-template-columns: 1fr;
 }
 
 /* ---------- Schede a comparsa ------------------------------------------ */
@@ -551,20 +548,26 @@ body,
    Le schede sono <details> (pymdownx.details): chiuse per impostazione
    predefinita, si aprono con un clic. Material le colora pero' come le
    "admonition" (bordo e icona azzurri, testo rimpicciolito): qui si
-   ripristina l'aspetto sobrio delle schede standard.
+   ripristina il testo normale e si usano i colori del tema: bordo nel
+   colore primario, intestazione con uno sfondo tenue dello stesso colore.
 */
 .md-typeset .grid > details.card {
   background-color: transparent;
-  border: .05rem solid var(--md-default-fg-color--lightest);
-  border-radius: .1rem;
+  border: .05rem solid var(--md-primary-fg-color);
+  border-radius: .4rem;         /* angoli arrotondati */
+  overflow: hidden;             /* lo sfondo dell'intestazione segue gli angoli */
   box-shadow: none;
   font-size: inherit;
   margin: 0;
   padding: 0 .8rem;
 }
 
+.md-typeset .grid > details.card:focus-within {
+  box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+}
+
 .md-typeset .grid > details.card > summary {
-  background-color: transparent;
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
   margin: 0 -.8rem;
   padding: .8rem 2rem .8rem .8rem;
 }
@@ -575,6 +578,7 @@ body,
 }
 
 .md-typeset .grid > details.card > summary::after {
+  background-color: var(--md-primary-fg-color);
   right: .6rem;
 }
 
