@@ -14,8 +14,19 @@
             "title": "Il Corso",
             "content_html": "<div class=\"grid\" markdown>\n\n<details class=\"card\" markdown>\n<summary><b>Corso</b></summary>\n\nObiettivi principali: capire come funziona Internet; capire i f...",
             "image": null,
-            "date_modified": "2026-12-19T19:54:39+01:00",
+            "date_modified": "2026-12-19T20:33:46+01:00",
             "date_published": "2026-12-16T12:52:09+01:00",
+            "authors": [],
+            "tags": null
+        },
+        {
+            "id": "https://bartolialberto.github.io/ComputerNetworks/Consigli%20per%20questo%20esame/Email%20vs%20whatsapp/",
+            "url": "https://bartolialberto.github.io/ComputerNetworks/Consigli%20per%20questo%20esame/Email%20vs%20whatsapp/",
+            "title": "Un email NON \u00e8 un whatsapp!",
+            "content_html": "<h1>Un email NON \u00e8 un whatsapp!</h1>\n<p>Sento che scrivere quanto segue \u00e8 un mio dovere didattico. Non ho nessun interesse personale a perdere tempo nello scrivere qu...</p>",
+            "image": null,
+            "date_modified": "2026-12-19T20:33:46+01:00",
+            "date_published": "2026-12-19T20:33:46+01:00",
             "authors": [],
             "tags": null
         },
@@ -38,17 +49,6 @@
             "image": null,
             "date_modified": "2026-12-19T18:35:45+01:00",
             "date_published": "2026-12-16T12:52:09+01:00",
-            "authors": [],
-            "tags": null
-        },
-        {
-            "id": "https://bartolialberto.github.io/ComputerNetworks/Aggiornamenti/",
-            "url": "https://bartolialberto.github.io/ComputerNetworks/Aggiornamenti/",
-            "title": "Aggiornamenti recenti",
-            "content_html": "<h1>Aggiornamenti recenti</h1>\n<p>Le pagine del sito modificate pi\u00f9 di recente. L'elenco \u00e8 generato\nautomaticamente dalla cronologia delle revisioni.</p>\n<ul>\n<li>*<em>2026-12-19</em>...</li>\n</ul>",
-            "image": null,
-            "date_modified": "2026-12-16T12:55:37+01:00",
-            "date_published": "2026-12-16T12:55:37+01:00",
             "authors": [],
             "tags": null
         },
