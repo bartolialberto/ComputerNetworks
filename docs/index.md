@@ -72,9 +72,27 @@ E' uno strumento basato sulla cosiddetta intelligenza artificiale: una specie di
 </details>
 
 <details class="card" markdown>
-<summary><b>RSS Feed</b></summary>
+<summary><b>Esame: Consigli</b></summary>
 
-È possibile seguire gli aggiornamenti anche via RSS:
+[Come si deve svolgere un esame scritto](Consigli%20per%20questo%20esame/Come%20si%20deve%20svolgere%20un%20esame%20scritto.md)
+
+[Consigli da chi ha avuto problemi](Consigli%20per%20questo%20esame/Consigli%20da%20chi%20ha%20avuto%20problemi.md)
+
+[Consigli per chi non ha seguito le lezioni](Consigli%20per%20questo%20esame/Consigli%20per%20chi%20non%20ha%20seguito%20le%20lezioni.md)
+
+[Tentare questo esame molte volte](Consigli%20per%20questo%20esame/Tentare%20questo%20esame%20molte%20volte.md)
+
+[Esprimersi correttamente](https://bartoli-alberto.blogspot.com/2025/06/one-must-write-correctly-one-must.html)
+
+E ricordate: [Un email non è un whatsapp!](Consigli%20per%20questo%20esame/Email%20vs%20whatsapp.md)
+</details>
+
+<details class="card" markdown>
+<summary><b>Aggiornamenti Recenti</b></summary>
+
+[Aggiornamenti](NotListed/Aggiornamenti.md)
+
+È possibile seguire gli aggiornamenti anche via feed RSS:
 [feed_rss_updated.xml](https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml).
 
 </details>
