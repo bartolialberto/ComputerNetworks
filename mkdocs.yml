@@ -25,7 +25,6 @@ hooks:
 
 plugins:
   - search
-  - autolinks
   - awesome-pages
   - exclude:
       glob:

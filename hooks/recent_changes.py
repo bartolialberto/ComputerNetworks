@@ -6,6 +6,7 @@ dalla cronologia git (stessa fonte di date usata dal feed RSS).
 Le pagine sotto NotListed/ sono escluse, coerentemente con il feed.
 """
 
+import posixpath
 import subprocess
 from pathlib import Path
 
@@ -87,6 +88,9 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
         section = src_uri.split("/")[0] if "/" in src_uri else ""
         title = _title_for(abs_path, src_uri)
         label = f"{section} — {title}" if section else title
-        lines.append(f"- **{day}** · [{label}](<{src_uri}>)")
+        # link relativo alla pagina che ospita l'elenco (non serve autolinks)
+        here = posixpath.dirname(page.file.src_uri.replace("\\", "/"))
+        href = posixpath.relpath(src_uri, here or ".")
+        lines.append(f"- **{day}** · [{label}](<{href}>)")
 
     return markdown.replace(MARKER, "\n".join(lines))

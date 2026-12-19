@@ -5,15 +5,15 @@
 
     Obiettivi principali: capire come funziona Internet; capire i fondamenti della Cybersecurity.
 
-    [Come organizzo lo studio di Internet](Come organizzo lo studio di Internet.md)
+    [Come organizzo lo studio di Internet](NotListed/Come%20organizzo%20lo%20studio%20di%20Internet.md)
     
-    [Argomenti](slide-merged.md).
+    [Argomenti](NotListed/slide-merged.md).
 
 ??? card ":material-book-open-page-variant: __Esame__"
 
     _Leggere con attenzione_ le [slide di presentazione del corso](https://docs.google.com/presentation/d/18j-GE-EVEtODLe_UXR0H7NZvYNAvVbnN/edit?usp=drive_link&ouid=108514973197758311322&rtpof=true&sd=true) perché dicono quasi tutto: contenuti, modalità d'esame ed altro.
     
-    Necessario presentare _in anticipo_ un semplice sito web con [questi requisiti](Sito web per esame.md) (_"posso farmi aiutare da [ChatGPT](ChatGPT.md)?"_)
+    Necessario presentare _in anticipo_ un semplice sito web con [questi requisiti](NotListed/Sito%20web%20per%20esame.md) (_"posso farmi aiutare da [ChatGPT](NotListed/ChatGPT.md)?"_)
 
 
     L'URL del sito deve essere inserito in un form.
@@ -28,7 +28,7 @@
 
     Le slide saranno distribuite su Microsoft Teams. Coprono l'intero corso.
 
-    [Esercizi](Esercizi.md)
+    [Esercizi](NotListed/Esercizi.md)
 
 ??? card ":material-book-open-page-variant: __Materiale didattico aggiuntivo__"
 
@@ -38,15 +38,15 @@
     
     _Quiz_ utili per _capire_ gli argomenti del corso e _Domande aperte_ molto importanti come _preparazione_ all'esame.
 
-    Tutto linkato nell'[elenco di argomenti](slide-merged.md).
+    Tutto linkato nell'[elenco di argomenti](NotListed/slide-merged.md).
 
 ??? card ":material-book-open-page-variant: __Esercitazioni pratiche da svolgere in autonomia__"
 
     _Lab_: Alcune consigliate per l'esame ed altre solo per chi è interessato a questi argomenti.
 
-    _Colab Notebook_: Esercitazioni pratiche guidate che si eseguono con un browser, su di una macchina virtuale Linux in cloud, con un account Google (["*cos'è un Colab Notebook?*"](Colab.md)). Da svolgere cercando di capire cosa si sta facendo, senza pensare alla loro utilità immediata ai fini del superamento dell'esame.
+    _Colab Notebook_: Esercitazioni pratiche guidate che si eseguono con un browser, su di una macchina virtuale Linux in cloud, con un account Google (["*cos'è un Colab Notebook?*"](NotListed/Colab.md)). Da svolgere cercando di capire cosa si sta facendo, senza pensare alla loro utilità immediata ai fini del superamento dell'esame.
 
-    Tutto linkato nell'[elenco di argomenti](slide-merged.md).
+    Tutto linkato nell'[elenco di argomenti](NotListed/slide-merged.md).
 
 ??? card ":material-book-open-page-variant: __NotebookLM__"
 

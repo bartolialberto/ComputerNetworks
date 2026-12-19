@@ -2,7 +2,7 @@
 
 *Cyberchef is a simple, intuitive [web app](https://gchq.github.io/CyberChef/) for carrying out all manner of "cyber" operations within a web browser. These operations include simple **encoding** like XOR and Base64, more complex **encryption** like AES, DES and Blowfish, creating binary and hexdumps, compression and decompression of data, calculating hashes and checksums, ..., changing character encodings, and much more* (from the [Github sources](https://github.com/gchq/CyberChef)).
 
-Make sure you read and understood the ["How Cyberchef works" section](Cyberchef encoding.md).
+Make sure you read and understood the ["How Cyberchef works" section](../3%20-%20Web/Cyberchef%20encoding.md).
 
 Deselect the "autobake" cell in the bottom row (this way you have to click "BAKE!" in order to run the selected recipe on the inserted input, which is easier to understand).
 

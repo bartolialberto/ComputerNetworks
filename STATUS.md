@@ -1,6 +1,6 @@
 # STATUS — Reti di Calcolatori e Principi di Cybersecurity
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-19_
 
 ## What this is
 MkDocs + Material course site (31 Markdown pages). Navigation is driven by
@@ -35,12 +35,23 @@ dates from git history, so an uncommitted edit is invisible to both.
 - Footer now uses `--header-gradient`, same as the header. Card icons use
   the new `--card-icon-color` variable.
 
+## Done 2026-12-19
+- Dropped the `autolinks` plugin: the 10 links that relied on it (in
+  `index.md`, `1 - Introduction/Approfondimenti.md`,
+  `6 - Network Security/Cyberchef Crypto.md`) are now paths relative to
+  their file. `hooks/recent_changes.py` now writes links relative to the
+  page that hosts the list. New links must be relative too (see Obsidian
+  setting below).
+
 ## Open items
 - Footer contrast: white text on the gradient's light end measures 2.70:1
   (nav link) and 2.16:1 (RSS icon), below the 3:1 minimum. Options: leave
   as is, reverse the gradient to `280deg`, or darken the footer text.
 - All 7 cards use the same icon (`book-open-page-variant`); distinct icons
   per card were offered but not applied.
+- Obsidian (`.obsidian/app.json`) still creates links with
+  `newLinkFormat: absolute`; without autolinks these break on the site.
+  Switch it to "Relative path to file" in Obsidian's Files and links settings.
 - No theme overrides at present — keep it that way if possible.
 
 ## Next step

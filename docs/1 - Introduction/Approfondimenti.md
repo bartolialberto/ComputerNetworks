@@ -5,7 +5,7 @@
 ### RFC
 
 - [The RFC Series](https://www.rfc-editor.org/) Sito ufficiale con tutti gli RFC
-- [RFC per Reti di Calcolatori](https://notebooklm.google.com/notebook/cd2d864a-47cd-4479-a3f2-1a33c004dc0c) Un NotebookLM in cui ho inserito tutti gli RFC usati in questo corso. Vedi l'elenco del Materiale Didattico nella [home page](index.md).
+- [RFC per Reti di Calcolatori](https://notebooklm.google.com/notebook/cd2d864a-47cd-4479-a3f2-1a33c004dc0c) Un NotebookLM in cui ho inserito tutti gli RFC usati in questo corso. Vedi l'elenco del Materiale Didattico nella [home page](../index.md).
 
 ## Applicativi TCP
 
