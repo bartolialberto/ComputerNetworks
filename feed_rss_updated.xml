@@ -13,8 +13,8 @@
     <language>it</language>
 
     
-    <pubDate>Wed, 16 Dec 2026 16:04:44 -0000</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 16:04:44 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 17:35:56 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:35:56 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -43,10 +43,47 @@
 
     Obiettivi principali: capire come funziona Internet; capire i fondam...</description>
       <link>https://bartolialberto.github.io/ComputerNetworks/</link>
-      <pubDate>Wed, 16 Dec 2026 17:04:38 +0100</pubDate>
+      <pubDate>Sat, 19 Dec 2026 18:35:45 +0100</pubDate>
       <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Risorse</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
+&lt;h2&gt;Processi Comunicanti&lt;/h2&gt;
+&lt;h3&gt;RFC&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.rfc-editor.org/&#34;&gt;The RFC Series&lt;/a&gt; Sito ufficiale con tutti gli RFC&lt;/li&gt;
+&lt;li&gt;[RFC per Reti di Calcolatori]...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</link>
+      <pubDate>Sat, 19 Dec 2026 18:35:45 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Lab - Cyberchef Crypto</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Cyberchef Crypto - OPTIONAL&lt;/h1&gt;
+&lt;p&gt;*Cyberchef is a simple, intuitive &lt;a href=&#34;https://gchq.github.io/CyberChef/&#34;&gt;web app&lt;/a&gt; for carrying out all manner of &#34;cyber&#34; operatio...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</link>
+      <pubDate>Sat, 19 Dec 2026 18:35:45 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</guid>
       
     </item>
     
@@ -60,7 +97,7 @@
 &lt;p&gt;Le pagine del sito modificate più di recente. L&#39;elenco è generato
 automaticamente dalla cronologia delle revisioni.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;*&lt;em&gt;2026-12-16&lt;/em&gt;...&lt;/li&gt;
+&lt;li&gt;*&lt;em&gt;2026-12-19&lt;/em&gt;...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/ComputerNetworks/Aggiornamenti/</link>
       <pubDate>Wed, 16 Dec 2026 12:55:37 +0100</pubDate>
@@ -105,27 +142,6 @@ automaticamente dalla cronologia delle revisioni.&lt;/p&gt;
       <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/5%20-%20IP/Approfondimenti/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Risorse</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Risorse&lt;/h1&gt;
-&lt;h2&gt;Processi Comunicanti&lt;/h2&gt;
-&lt;h3&gt;RFC&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.rfc-editor.org/&#34;&gt;The RFC Series&lt;/a&gt; Sito ufficiale con tutti gli RFC&lt;/li&gt;
-&lt;li&gt;[RFC per Reti di Calcolatori]...&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</link>
-      <pubDate>Wed, 16 Dec 2026 12:52:09 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/1%20-%20Introduction/Approfondimenti/</guid>
       
     </item>
     
@@ -344,22 +360,6 @@ automaticamente dalla cronologia delle revisioni.&lt;/p&gt;
       <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Crypto%20in%20pratica/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Lab - Cyberchef Crypto</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Cyberchef Crypto - OPTIONAL&lt;/h1&gt;
-&lt;p&gt;*Cyberchef is a simple, intuitive &lt;a href=&#34;https://gchq.github.io/CyberChef/&#34;&gt;web app&lt;/a&gt; for carrying out all manner of &#34;cyber&#34; operatio...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</link>
-      <pubDate>Wed, 16 Dec 2026 12:52:09 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/ComputerNetworks/feed_rss_updated.xml">Reti di Calcolatori e Principi di Cybersecurity</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/ComputerNetworks/6%20-%20Network%20Security/Cyberchef%20Crypto/</guid>
       
     </item>
     
